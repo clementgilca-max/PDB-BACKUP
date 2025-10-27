@@ -1,0 +1,8 @@
+pandas
+openpyxl
+tksheet
+ttkthemes
+reportlab
+networkx
+pyxlsb; platform_system == "Windows"
+pywin32; platform_system == "Windows"
